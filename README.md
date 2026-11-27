@@ -18,7 +18,7 @@
 
 I'm Rafli — a **graphic designer and creative explorer** interested in visual identity, print production, digital experiences, and creative communities.
 
-I also use **vibe coding** to explore web ideas. AI tools help me turn concepts into prototypes; I focus on the brief, visual direction, user flow, testing, and refinement. I'm not presenting myself as a traditional software engineer. I learn by building, reviewing what works, and improving the result.
+I also use **vibe coding** and AI-assisted workflows to build web apps, native macOS/Windows utilities, and CLI tools. I focus on the brief, visual direction, user flow, testing, and refinement rather than presenting myself as a traditional software engineer. I learn by shipping, reviewing what works, and improving the result.
 
 My design approach is simple: **make it clear, make it useful, and take care of the details.**
 
@@ -36,9 +36,13 @@ My design approach is simple: **make it clear, make it useful, and take care of 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23426EA5" width="19" height="19" alt="" /> Digital Exploration</h3>
-      <p>UI/UX concepts, web prototypes, project planning, and AI-assisted product experiments.</p>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23426EA5" width="19" height="19" alt="" /> Web &amp; UI/UX Exploration</h3>
+      <p>Interactive web prototypes, browser-based creative toolkits, community sites, and Next.js portfolio systems.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/lucide/cpu.svg?color=%23426EA5" width="19" height="19" alt="" /> Desktop &amp; CLI Tooling</h3>
+      <p>Native macOS menu-bar and Notch utilities in Swift, Python terminal hubs, and experimental language design.</p>
     </td>
   </tr>
 </table>
@@ -48,8 +52,46 @@ My design approach is simple: **make it clear, make it useful, and take care of 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/lucide/music.svg?color=%23426EA5" width="21" height="21" alt="" /> <a href="https://github.com/Rafli161102/notchlyrics">NotchLyrics</a></h3>
+      <p>Real-time synchronized karaoke lyrics for macOS Touch Bar &amp; Notch, Windows 10/11 OLED overlay, and Chrome/Edge extensions—built with Golden Ratio UI, CoreAudio vocal auto-sync, and multi-source lyrics.</p>
+      <p>
+        <a href="https://github.com/Rafli161102/notchlyrics"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-426EA5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open NotchLyrics repository" /></a>
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/macOS%20%26%20Windows-203752?style=flat-square" alt="macOS and Windows" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/lucide/terminal.svg?color=%23426EA5" width="21" height="21" alt="" /> <a href="https://github.com/Rafli161102/nexus-cli">Nexus CLI</a></h3>
+      <p>An open-source, animated Terminal UI and unified CLI control hub that brings AI CLIs, local Ollama models, developer shells, and zero-key public APIs together in one workspace.</p>
+      <p>
+        <a href="https://github.com/Rafli161102/nexus-cli"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-426EA5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open Nexus CLI repository" /></a>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/lucide/battery-charging.svg?color=%23426EA5" width="21" height="21" alt="" /> <a href="https://github.com/Rafli161102/powersaver-mac">PowerSaver for macOS</a></h3>
+      <p>A lightweight, event-driven macOS menu bar app and battery optimization toolkit using IOKit power notifications, LaunchAgent toggles, and Apple Silicon/Intel-safe <code>pmset</code> tuning.</p>
+      <p>
+        <a href="https://github.com/Rafli161102/powersaver-mac"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-426EA5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open PowerSaver repository" /></a>
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/macOS-203752?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="macOS" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/lucide/layers.svg?color=%23426EA5" width="21" height="21" alt="" /> <a href="https://github.com/Rafli161102/QIVRA">QIVRA</a></h3>
+      <p>Pre-alpha software modernization platform exploring codebase intelligence, deterministic migration recipes, diff-before-mutation previews, and reproducible validation.</p>
+      <p>
+        <a href="https://github.com/Rafli161102/QIVRA"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-426EA5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open QIVRA repository" /></a>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/terminal-square.svg?color=%23426EA5" width="21" height="21" alt="" /> <a href="https://github.com/Rafli161102/wibuscript">WibuScript</a></h3>
-      <p>A playful programming-language experiment exploring syntax, a TypeScript-based interpreter, and developer tooling. A space to test unusual ideas and learn through iteration.</p>
+      <p>A playful 4-dialect esoteric programming language with a TypeScript interpreter, JavaScript transpiler, CLI REPL, and interactive web playground.</p>
       <p>
         <a href="https://github.com/Rafli161102/wibuscript"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-426EA5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open WibuScript repository" /></a>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
@@ -57,18 +99,141 @@ My design approach is simple: **make it clear, make it useful, and take care of 
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/git-branch.svg?color=%23426EA5" width="21" height="21" alt="" /> <a href="https://github.com/Rafli161102/seira">Seira</a></h3>
-      <p>An early-stage language-design experiment exploring predictable behaviour, explicit effects, and compiler foundations.</p>
+      <p>An early-stage language-design experiment (Seed <code>0.0.10-s</code>) exploring predictable semantics, explicit effects, and capability-based I/O boundaries.</p>
       <p>
         <a href="https://github.com/Rafli161102/seira"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-426EA5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open Seira repository" /></a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/LANGUAGE%20DESIGN-203752?style=flat-square&amp;logo=gitbook&amp;logoColor=white" alt="Language design" />
       </p>
     </td>
   </tr>
 </table>
 
+<h2><img src="https://api.iconify.design/lucide/activity.svg?color=%23426EA5" width="22" height="22" alt="" /> GitHub Activity &amp; Languages</h2>
+
+<p>Public activity and language distribution across <strong>18 public repositories</strong> (16 original + 2 forks) as of <strong>27 November 2026</strong>.</p>
+
+![GitHub Activity Overview — light theme](https://raw.githubusercontent.com/Rafli161102/Rafli161102/main/assets/github-activity-light-v1.svg#gh-light-mode-only)
+
+![GitHub Activity Overview — dark theme](https://raw.githubusercontent.com/Rafli161102/Rafli161102/main/assets/github-activity-dark-v1.svg#gh-dark-mode-only)
+
+<table>
+  <tr>
+    <th align="left">Activity Metric</th>
+    <th align="left">Total</th>
+    <th align="left">Breakdown</th>
+  </tr>
+  <tr>
+    <td><strong>Total Contributions (2023–2026)</strong></td>
+    <td><strong>2,146</strong></td>
+    <td>2026: <strong>2,052</strong> &nbsp;·&nbsp; 2025: <strong>93</strong> &nbsp;·&nbsp; 2024: <strong>0</strong> &nbsp;·&nbsp; 2023: <strong>1</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Public Commits (Default Branches)</strong></td>
+    <td><strong>580</strong></td>
+    <td>Across 16 original public repositories (555 authored commits in GitHub search)</td>
+  </tr>
+  <tr>
+    <td><strong>Pull Requests (Public)</strong></td>
+    <td><strong>59</strong></td>
+    <td>52 merged &nbsp;·&nbsp; 2 open &nbsp;·&nbsp; 5 closed</td>
+  </tr>
+  <tr>
+    <td><strong>Repositories &amp; Stars</strong></td>
+    <td><strong>18 repos</strong></td>
+    <td>16 original &nbsp;·&nbsp; 2 forks &nbsp;·&nbsp; 5 stars</td>
+  </tr>
+</table>
+
+![Programming Languages Across Repositories — light theme](https://raw.githubusercontent.com/Rafli161102/Rafli161102/main/assets/languages-breakdown-light-v1.svg#gh-light-mode-only)
+
+![Programming Languages Across Repositories — dark theme](https://raw.githubusercontent.com/Rafli161102/Rafli161102/main/assets/languages-breakdown-dark-v1.svg#gh-dark-mode-only)
+
+<table>
+  <tr>
+    <th align="left">Language</th>
+    <th align="center">Used in Repos</th>
+    <th align="center">Primary Repo Count</th>
+    <th align="right">Code Share</th>
+    <th align="right">Volume</th>
+  </tr>
+  <tr>
+    <td><strong>TypeScript</strong></td>
+    <td align="center">3 / 16</td>
+    <td align="center">3</td>
+    <td align="right">46.87%</td>
+    <td align="right">2.31 MB</td>
+  </tr>
+  <tr>
+    <td><strong>HTML</strong></td>
+    <td align="center">10 / 16</td>
+    <td align="center">8</td>
+    <td align="right">24.13%</td>
+    <td align="right">1.19 MB</td>
+  </tr>
+  <tr>
+    <td><strong>Swift</strong></td>
+    <td align="center">2 / 16</td>
+    <td align="center">2</td>
+    <td align="right">10.23%</td>
+    <td align="right">504 KB</td>
+  </tr>
+  <tr>
+    <td><strong>JavaScript</strong></td>
+    <td align="center">8 / 16</td>
+    <td align="center">—</td>
+    <td align="right">8.17%</td>
+    <td align="right">403 KB</td>
+  </tr>
+  <tr>
+    <td><strong>CSS</strong></td>
+    <td align="center">8 / 16</td>
+    <td align="center">—</td>
+    <td align="right">6.37%</td>
+    <td align="right">314 KB</td>
+  </tr>
+  <tr>
+    <td><strong>Python</strong></td>
+    <td align="center">2 / 16</td>
+    <td align="center">2</td>
+    <td align="right">3.37%</td>
+    <td align="right">166 KB</td>
+  </tr>
+  <tr>
+    <td><strong>Shell</strong></td>
+    <td align="center">6 / 16</td>
+    <td align="center">—</td>
+    <td align="right">0.73%</td>
+    <td align="right">36.2 KB</td>
+  </tr>
+  <tr>
+    <td><strong>PowerShell</strong></td>
+    <td align="center">1 / 16</td>
+    <td align="center">—</td>
+    <td align="right">0.09%</td>
+    <td align="right">4.6 KB</td>
+  </tr>
+  <tr>
+    <td><strong>Ruby</strong></td>
+    <td align="center">1 / 16</td>
+    <td align="center">—</td>
+    <td align="right">0.03%</td>
+    <td align="right">1.6 KB</td>
+  </tr>
+  <tr>
+    <td><strong>Makefile</strong></td>
+    <td align="center">1 / 16</td>
+    <td align="center">—</td>
+    <td align="right">0.01%</td>
+    <td align="right">0.6 KB</td>
+  </tr>
+</table>
+
+<p><sub>One original repository (this profile repository) uses Markdown/SVG assets without a detected programming language.</sub></p>
+
 <h2><img src="https://api.iconify.design/lucide/shapes.svg?color=%23426EA5" width="22" height="22" alt="" /> Skills &amp; Toolkit</h2>
 
-<p>Grouped by the work itself, not by a long list of technology names. Design and print capabilities reflect my portfolio; the web stack covers tools I have used or explored through AI-assisted projects.</p>
+<p>Grouped by the work itself, not by a long list of technology names. Design and print capabilities reflect my portfolio; the software stack covers tools I have used or explored across web, desktop, and AI-assisted projects.</p>
 
 <table>
   <tr>
@@ -89,12 +254,12 @@ My design approach is simple: **make it clear, make it useful, and take care of 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23426EA5" width="19" height="19" alt="" /> 03 / UI/UX &amp; Digital Prototyping</h3>
+      <h3><img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23426EA5" width="19" height="19" alt="" /> 03 / Digital, Desktop &amp; CLI Prototyping</h3>
       <img src="https://raw.githubusercontent.com/Rafli161102/Rafli161102/main/assets/skills-web-light-v4.svg#gh-light-mode-only" width="100%" alt="GitHub, VS Code, TypeScript, JavaScript, Node.js, Next.js, React and Tailwind CSS brand icons — light theme" />
       <img src="https://raw.githubusercontent.com/Rafli161102/Rafli161102/main/assets/skills-web-dark-v4.svg#gh-dark-mode-only" width="100%" alt="GitHub, VS Code, TypeScript, JavaScript, Node.js, Next.js, React and Tailwind CSS brand icons — dark theme" />
-      <p align="center"><strong>GitHub</strong> &nbsp;·&nbsp; <strong>VS Code</strong> &nbsp;·&nbsp; <strong>TypeScript</strong> &nbsp;·&nbsp; <strong>JavaScript</strong><br /><strong>Node.js</strong> &nbsp;·&nbsp; <strong>Next.js</strong> &nbsp;·&nbsp; <strong>React</strong> &nbsp;·&nbsp; <strong>Tailwind CSS</strong></p>
+      <p align="center"><strong>GitHub</strong> &nbsp;·&nbsp; <strong>VS Code</strong> &nbsp;·&nbsp; <strong>TypeScript</strong> &nbsp;·&nbsp; <strong>JavaScript</strong><br /><strong>Node.js</strong> &nbsp;·&nbsp; <strong>Next.js</strong> &nbsp;·&nbsp; <strong>React</strong> &nbsp;·&nbsp; <strong>Tailwind CSS</strong><br /><em>Also exploring:</em> <strong>Swift</strong> &nbsp;·&nbsp; <strong>Python</strong> &nbsp;·&nbsp; <strong>Shell</strong></p>
       <p><strong>Focus areas</strong></p>
-      <p>UI/UX exploration, web prototyping, website development, and AI-assisted building.</p>
+      <p>UI/UX exploration, web apps, native macOS utilities, Python CLI hubs, and AI-assisted building.</p>
       <p><sub>The technology logos represent tools in my project toolbox, not expert-level proficiency in every item.</sub></p>
     </td>
     <td width="50%" valign="top">
